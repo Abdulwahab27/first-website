@@ -1,0 +1,182 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MY WEBSITE</title>
+    <meta name="description" content="Country Factfile - Explore countries around the world.">
+    <link rel="stylesheet" href="stylev2.css">
+    <script src="index.js" defer></script>
+
+    <style>
+        /* Ensuring the background image fits the screen */
+        body {
+            background-image: url('');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+        }
+
+        h1, h2 {text-align: center; margin: 20px 0;}
+
+        h1 {font-size: 3em; font-weight: bold;}
+
+        h2 {font-size: 2em;}
+
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        p {text-align: center; font-size: 18px;}
+
+        form input[type="text"],
+        form input[type="email"],
+        form input[type="password"],
+        form input,[type="phone"],
+        form input[type="date"],
+        form input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border-radius: 20px;
+            border: 2px solid #ccc;
+            font-size: 16px;
+        }
+
+        form input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        .login-text {font-size: 18px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <body style="background-image: url('barber-background.jpg'); background-size: cover; background-repeat: no-repeat;">   
+    <h1 style="font-family: 'tahoma', sans-serif;">Clip Reserve</h1>
+
+    <div class="container">
+        <p><strong></strong></p>
+        <h1>Create an account</h1>
+
+        
+
+        <form id="createAccountForm" action="/CreateAccount" method="post">
+    <label for="name">Name</label>
+    <input type="text" name="name" placeholder="Enter your name" required>
+
+    <label for="surname">Surname</label>
+    <input type="text" name="surname" placeholder="Enter your surname">
+
+    <label for="dob">Date of birth</label>
+    <input type="date" name="dob">
+
+    <label for="telephone">Telephone</label>
+    <input type="tel" name="telephone" placeholder="Enter your phone number">
+
+    <label for="email">Email</label>
+    <input type="email" name="email" placeholder="Enter your email">
+
+    <label for="password">Password</label>
+    <input type="password" name="password" placeholder="Enter your password">
+
+    <input type="checkbox" checked="checked"> I agree to the Terms and Conditions
+    <input type="submit" value="Create an account">
+    <input type="submit" value="Login" onclick="location.href='Login.html'">
+</form>
+
+        <form action="index.html" method="post"></form> -->
+    
+
+
+        <!-- <p class="login-text">Idk</p>
+
+    </div>
+
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreateAccount</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+
+<body class="CreateAccount">
+    <div class="wrapper">
+        <form action="">
+            <h1>Create an account</h1>
+<store information in database>
+            <div class="input-box">
+                <input type="text" placeholder="Name" required>
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Surname" required>
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Date of Birth" required>
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="tel" placeholder="Phone Number" required>
+                <i class='bx bxs-phone'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Email" required>
+                <i class='bx bxs-envelope' ></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Password" required>
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+        </store>
+
+            <div class="remember-forget">
+                <label><input type="checkbox">Remember me</label>
+                <label><input type="checkbox">Agree to the terms and conditions</label>
+                <!-- <a href="#">Agree to Terms and Conditions</a> -->
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+        
+
+        <div class="register-link">
+            <p>Already have an account? <a href="Login.html">Log In</a></p>
+        </div>
+        </form>
+    </div>
+</body>
+</html>

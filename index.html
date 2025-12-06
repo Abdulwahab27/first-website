@@ -1,77 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>MY WEBSITE</title>
-    <meta name="description" content="Country Factfile - Explore countries around the world.">
-    <link rel="stylesheet" href="style.css">
-    <style>
-        /* Ensuring the background image fits the screen */
-        body {
-            background-image: url('');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            color: white;
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            height: 100vh;
-        }
 
-        h1, h2 {text-align: center;margin: 20px 0;}
-
-        h1 {font-size: 3em;font-weight: bold;}
-
-        h2 {font-size: 2em;}
-
-        .container {max-width: 400px;margin: 0 auto;padding: 40px;background-color: rgba(0, 0, 0, 0.7);border-radius: 20px;box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);}
-
-        p {text-align: center;font-size: 18px;}
-
-        form input[type="text"],
-        form input[type="password"],
-        form input[type="submit"] 
-        {width: 100%;padding: 10px;margin: 10px 0;border-radius: 5px;border: 1px solid #ccc;font-size: 16px;}
-
-        form input[type="submit"] 
-        {background-color: #4CAF50;color: white;border: none;cursor: pointer;}
-
-        form input[type="submit"]:hover {background-color: #45a049;}
-
-        .login-text {font-size: 18px;margin-top: 10px; }
-    </style>
-</head>
-<body>
-
-    <h1>My Website</h1>
-
-    <div class="container">
-        <p><strong></strong></p>
-        <h1>Welcome</h1>
-
-    
-
-        <h2>Create an account</h2>
+<html>
+    <head>
+        <script src="https://kit.fontawesome.com/f872f9a66c.js" crossorigin="anonymous"></script>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1 class="Title">Clips Reserved</h1>
+            <a href="book.html" class="BookBTN">Book Now</a>
+             <a href="CreateAccount.html" class="AccountBTN">Create an account</a>
+        </header>
         
-        <form action="redirection.html" method="post">
-            <input type="text" name="username" placeholder="enter your name" required>
-            <input type="password" name="password" placeholder="enter a Password" required>
-            <input type="submit" value="create an account">
-            <form action="interactive.html" method="post">
-            
-        </form>
 
-        <form action="redirection.html" method="post">
-        <form id="guestForm"> <input type="submit" value="Continue as Guest">
-        </form>
+        <div id="hero">
+            <h2 class="heroheader">Welcome to Clips Reserved</h2>
+            <p class="subheader">The one place for all your barber needs!</p>
 
-         <p class="login-text">a few steps away from jumping right in.</p>
+        </div>
 
-    </div>
+        <div id="services">
+            <h2>See...</h2>
+            <div class="grid">
+                <div class="service">
+                    <a href="HTML/team.html" rel="noopener noreferrer" class="button">
+                        <h3>Our Team</h3>
+                        <p>Meet our amazing and talented barbers.</p>
+                    </a>
+                </div>
+                <div class="service">
+                    <a href="HTML/service.html" rel="noopener noreferrer" class="button">
+                        <h3>Our Services</h3>
+                        <p>Find out the ways we give you a glow up.</p>
+                    </a>
+                </div>
+                <div class="service">
+                    <a href="price.html" rel="noopener noreferrer" class="button">
+                        <h3>Our Pricing</h3>
+                        <p>Click here to view the prices we offer for each service.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
 
+        <footer>
+            <div class="upper_footer">
+                <div class="opening_hours">
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Friday: 8:00 AM - 7:00 PM</p>
+                    <p>Saturday: 10:00 AM - 5:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+                <div class="socials">
+                    <h3>Follow Us</h3>
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.twitter.com/" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+                <div class="logo">
 
-</body>
+                </div>
+            </div>
+            <div class="lower-footer">
+                <p id="">&copy; Abdul Wahab 2025</p>
+            </div>
+        </footer>
+
+        <script src="" async defer></script>
+        <script>
+        document.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", function (e) {
+      if (this.href.includes(window.location.origin)) {
+        e.preventDefault();
+        document.body.classList.add("fade-out");
+        setTimeout(() => {
+          window.location = this.href;
+        }, 500); 
+      }
+    });
+  });
+</script>
+
+    </body>
 </html>

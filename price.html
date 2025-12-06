@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Service Prices | Clip Reserve</title>
+    <meta name="description" content="Barber service prices">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background: #f8f8f8;
+            font-family: 'Nunito Sans', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .price-container {
+            max-width: 500px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            padding: 32px 24px;
+        }
+        h1 {
+            text-align: center;
+            color: #5f4c43;
+            font-family: 'Cal Sans', Arial, sans-serif;
+            margin-bottom: 32px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 1.1em;
+        }
+        th, td {
+            padding: 14px 10px;
+            text-align: left;
+        }
+        th {
+            background: #edd7cf;
+            color: #5f4c43;
+            font-weight: 700;
+        }
+        tr:nth-child(even) {
+            background: #f4f7f5;
+        }
+        tr:nth-child(odd) {
+            background: #fff;
+        }
+        td.price {
+            text-align: right;
+            font-weight: 600;
+            color: #4ea983;
+        }
+    </style>
+</head>
+<body>
+    <div class="price-container">
+        <h1>Our Services & Prices</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Haircut</td>
+                    <td class="price">£20</td>
+                </tr>
+                <tr>
+                    <td>Fade</td>
+                    <td class="price">£25</td>
+                </tr>
+                <tr>
+                    <td>Beard Trim</td>
+                    <td class="price">£10</td>
+                </tr>
+                <tr>
+                    <td>Haircut + Beard Trim</td>
+                    <td class="price">£29</td>
+                </tr>
+                <tr>
+                    <td>Hot Towel Shave</td>
+                    <td class="price">£15</td>
+                </tr>
+                <tr>
+                    <td>Kids Cut</td>
+                    <td class="price">£15</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+  window.addEventListener("load", () => {
+    document.body.classList.add("loaded");
+  });
+</script>
+
+</body>
+</html>

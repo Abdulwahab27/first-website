@@ -1,0 +1,202 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MY WEBSITE</title>
+    <meta name="description" content="Country Factfile - Explore countries around the world.">
+    <link rel="stylesheet" href="stylev2.css">
+    <script src="index.js" defer></script>
+
+    <style>
+        /* Ensuring the background image fits the screen */
+        body {
+            background-image: url('');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+        }
+
+        h1, h2 {text-align: center; margin: 20px 0;}
+
+        h1 {font-size: 3em; font-weight: bold;}
+
+        h2 {font-size: 2em;}
+
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 20px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        p {text-align: center; font-size: 18px;}
+
+        form input[type="text"],
+        form input[type="email"],
+        form select,[type="text"],
+        form input[type="time"],
+        form input[type="date"],
+        form input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border-radius: 20px;
+            border: 2px solid #ccc;
+            font-size: 16px;
+        }
+
+        form input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        .login-text {font-size: 18px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <body style="background-image: url('barber-background.jpg'); background-size: cover; background-repeat: no-repeat;">   
+    <h1 style="font-family: 'tahoma', sans-serif;">Clip Reserve</h1>
+
+    <div class="container">
+        <p><strong></strong></p>
+        <h1>Booking Form</h1>
+
+        
+        <form id="createAccountForm" action="index.html" method="post">
+        <input type="text" name="Full Name" placeholder="Enter your full name" required>
+
+        <input type="email" name="Email" placeholder="Enter registered email" required>
+
+
+        <select name="service" placeholder="service" required>
+        <option value="" disabled selected>Select a service</option>
+        <option value="haircut">Haircut</option>
+        <option value="fade">Fade</option>
+        <option value="beard-trim">Beard Trim</option>
+        <option value="combo">Haircut + Beard Trim</option>
+        <option value="combo2">Hot towel shave</option>
+        <option value="kids-cut">Kids Cut</option>
+    </select>
+
+
+         <select name="barber" placeholder="which barber would you want" required>
+        <option value="" disabled selected>Select a barber</option>
+        <option value="barber1">Aj1</option>
+        <option value="barber5">My Baby Zuhayb</option>
+        <option value="barber2">Elham Niazi</option>
+        <option value="barber3">Musa Mumtaz</option>
+        <option value="barber4">Yusuf flores</option>
+        <option value="barber5">Ahmed armaan naeem</option>
+        <option value="barber5">Nathaniel Anguila camacho</option>
+    </select>
+
+        <select name="pay" placeholder="would you like to pay cash or card" required>
+        <option value="" disabled selected>Select a payment method</option>
+        <option value="cash">Cash</option>
+        <option value="card">Card</option>
+    </select>
+
+        <input type="time" name="time" placeholder="when would you want your appointment" required>
+
+        <input type="date" name="date" placeholder="what day would you want your appointment" required>
+
+        <input type="submit" value="Book">
+
+        <form action="index.html" method="post"></form>
+        </form>
+
+
+        <p class="login-text">we cant wait to see you.</p>
+
+    </div>
+
+</body>
+</html> -->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+
+<body class="Bookingform">
+    <div class="wrapper">
+        <form action="">
+            <h1>Booking form</h1>
+
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" required>
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Registered Email" required>
+                <i class='bx bxs-envelope' ></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="service" required>
+                <i class='bx bx-cut'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Barber" required>
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Payemnt Method" required>
+                <i class='bx bxs-credit-card'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Date" required>
+                <i class='bx bxs-calendar'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Time" required>
+                <i class='bx bxs-time'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="How would you like to recieve confirmation message" required>
+                <i class='bx bxs-comment-dots'></i>
+            </div>
+
+            <button type="submit" class="btn">Book</button>
+
+        <div class="register-link">
+            <p>Don't have an account? <a href="CreateAccount.html">Register</a></p>
+        </div>
+        </form>
+    </div>
+</body>
+</html>
